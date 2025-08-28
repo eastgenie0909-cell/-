@@ -1,0 +1,3 @@
+-keep class com.example.tqqqwidget.** { *; }
+-keep class kotlinx.** { *; }
+-keep class okhttp3.** { *; }
