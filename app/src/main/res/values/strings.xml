@@ -1,5 +1,3 @@
 <resources>
-    <string name="app_name">TQQQ 200MA 위젯</string>
-    <string name="title">TQQQ·SPLG 줄매도, SGOV 줄매수</string>
-    <string name="subtitle">TQQQ,SPLG 200MA 근접시 분할매도\nSGOV 다음달초 분할매수</string>
+    <string name="app_name">TQQQ Widget</string>
 </resources>
